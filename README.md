@@ -20,7 +20,7 @@ The project includes:
 
 Dataset: UCI Heart Disease Dataset  
 Source: Kaggle  
-Link: https://www.kaggle.com/datasets/ronitf/heart-disease-uci  
+Link: https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data 
 
 Total Records: 920  
 Total Features: 15 Input Features + 1 Target Variable  
